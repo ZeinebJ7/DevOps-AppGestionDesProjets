@@ -38,4 +38,8 @@ public class ProjetServiceImpl implements IProjetService {
     public List<Projet> getAllProjets() {
         return projetRepository.findAll();
     }
-}
+    // BUG VOLONTAIRE POUR LE BONUS SONARQUBE
+    public String testBugSonar() {
+        String value = null;
+        return value.toString();
+    }}
