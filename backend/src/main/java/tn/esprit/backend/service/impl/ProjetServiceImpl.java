@@ -1,3 +1,4 @@
+
 package tn.esprit.backend.service.impl;
 
 import lombok.AllArgsConstructor;
@@ -7,6 +8,7 @@ import tn.esprit.backend.repository.ProjetRepository;
 import tn.esprit.backend.service.IProjetService;
 
 import java.util.List;
+import java.util.Optional;
 
 @Service
 @AllArgsConstructor
@@ -38,8 +40,10 @@ public class ProjetServiceImpl implements IProjetService {
     public List<Projet> getAllProjets() {
         return projetRepository.findAll();
     }
+
     // BUG VOLONTAIRE POUR LE BONUS SONARQUBE
-    public String testBugSonar() {
-        String value = null;
-        return value.toString();
-    }}
+    public Optional<String> testBugSonar() {
+        return null;
+    }
+}
+
