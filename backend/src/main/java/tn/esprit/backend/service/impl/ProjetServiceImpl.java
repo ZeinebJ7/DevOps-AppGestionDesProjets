@@ -8,8 +8,6 @@ import tn.esprit.backend.repository.ProjetRepository;
 import tn.esprit.backend.service.IProjetService;
 
 import java.util.List;
-import java.util.Optional;
-
 @Service
 @AllArgsConstructor
 public class ProjetServiceImpl implements IProjetService {
@@ -41,9 +39,5 @@ public class ProjetServiceImpl implements IProjetService {
         return projetRepository.findAll();
     }
 
-    // BUG VOLONTAIRE POUR LE BONUS SONARQUBE
-    public Optional<String> testBugSonar() {
-        return null;
-    }
 }
 
